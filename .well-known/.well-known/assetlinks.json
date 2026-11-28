@@ -1,8 +1,0 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "app.byam.fitness",
-    "sha256_cert_fingerprints": ["91:08:8D:2D:18:88:4D:D8:F9:35:60:EF:12:11:1C:C5:1A:02:8A:AE:48:D9:32:64:78:5A:E5:94:77:80:C1:C7"]
-  }
-}]
