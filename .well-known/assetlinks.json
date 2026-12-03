@@ -1,8 +1,1 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "app.byam.fitness",
-    "sha256_cert_fingerprints": ["91:08:8D:2D:18:88:4D:D8:F9:35:60:EF:12:11:1C:C5:1A:02:8A:AE:48:D9:32:64:78:5A:E5:94:77:80:C1:C7"]
-  }
-}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"app.byam.fitness","sha256_cert_fingerprints":["58:D5:23:F8:6A:1A:CD:DE:CF:87:53:91:59:E0:39:0E:CE:DB:5D:51:F6:2A:0C:27:4F:57:CD:4D:B8:0A:D3:72","91:08:8D:2D:18:88:4D:D8:F9:35:60:EF:12:11:1C:C5:1A:02:8A:AE:48:D9:32:64:78:5A:E5:94:77:80:C1:C7"]}}]
